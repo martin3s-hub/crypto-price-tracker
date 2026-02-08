@@ -1,0 +1,16 @@
+# Virtualenv
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+
+# Generated data
+data/prices.csv
+charts/*.png
